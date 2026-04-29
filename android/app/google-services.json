@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "843566397782",
+    "project_id": "food-recipe-app-2aa00",
+    "storage_bucket": "food-recipe-app-2aa00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:843566397782:android:441a17189a61d62948fef7",
+        "android_client_info": {
+          "package_name": "com.example.food_recipe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI48_8122g4_vuwCMNKV3y6orvMHi0WD8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
